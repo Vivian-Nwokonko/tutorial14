@@ -1,0 +1,1 @@
+I intend to develop a school website using tailwind css, django
